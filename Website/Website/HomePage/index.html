@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>JanSahayata</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    
+</head>
+<!--<div class="chatbot-container">-->
+<!--    <button class="chatbot-button" id="chatbotButton">-->
+<!--        <i class="fas fa-comment-dots"></i>-->
+<!--    </button>-->
+<!--    -->
+<!--    <div class="chatbot-window" id="chatbotWindow">-->
+<!--        <div class="chatbot-header">-->
+<!--            <h3 id="chatbotTitle">Jansahayata Assistant</h3>-->
+<!--            <div class="language-switcher">-->
+<!--                <button class="lang-btn" data-lang="en">EN</button>-->
+<!--                <button class="lang-btn" data-lang="hi">HI</button>-->
+<!--                <button class="lang-btn" data-lang="mr">MR</button>-->
+<!--            </div>-->
+<!--            <button class="close-button" id="closeButton">✖</button>-->
+<!--        </div>-->
+<!--        <div class="chatbot-messages" id="chatbotMessages">-->
+<!--            <div class="bot-message" data-lang="en">-->
+<!--                Hello! I'm here to help you with information about government schemes. -->
+<!--                How can I assist you today?-->
+<!--            </div>-->
+<!--            <div class="bot-message" data-lang="hi" style="display:none">-->
+<!--                नमस्ते! मैं सरकारी योजनाओं के बारे में जानकारी देने के लिए यहां हूं। -->
+<!--                मैं आपकी कैसे मदद कर सकता हूँ?-->
+<!--            </div>-->
+<!--            <div class="bot-message" data-lang="mr" style="display:none">-->
+<!--                नमस्कार! मी तुम्हाला सरकारी योजनांबद्दल माहिती देण्यासाठी इथे आहे.-->
+<!--                मी तुमची कशी मदत करू शकतो?-->
+<!--            </div>-->
+<!--            <div class="quick-options" id="quickOptions">-->
+<!--                &lt;!&ndash; Options will be inserted here by JavaScript &ndash;&gt;-->
+<!--            </div>-->
+<!--        </div>-->
+<!--        <div class="chatbot-input">-->
+<!--            <input type="text" id="userInput" placeholder="Type your question here...">-->
+<!--            <button id="sendButton"><i class="fas fa-paper-plane"></i></button>-->
+<!--        </div>-->
+<!--    </div>-->
+<!--</div>-->
+
+<!-- Add Font Awesome for icons if not already included -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!-- Add the chatbot CSS and JS -->
+<link rel="stylesheet" href="/Website/chatbot/chatbot.css">
+<script src="/Website/chatbot/chatbot.css"></script>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="/Website/HomePage/newlop-removebg-preview.png" alt="JanSahayata Logo" class="logo-img">
+                <span class="logo-text">JanSahayata</span>
+            </div>
+            
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="/Website/HomePage/AboutUs/index.html" class="nav-link">About Us</a></li>
+                    <li><a href="#contact" class="nav-link">Contact Us</a></li>
+                </ul>
+                
+                <div class="user-actions">
+                    <div class="profile-container">
+                        <a href="#" class="profile-link">
+                            <img src="/Website/HomePage/Sponsers Logo/image copy.png" alt="Profile" class="profile-pic">
+                            <span id="profileName" class="profile-name">Kumar</span>
+                            <i class="fas fa-chevron-down profile-arrow"></i>
+                        </a>
+                        <div class="profile-dropdown">
+                            <a href="/Website/Frontend/index.html" class="dropdown-link">My Profile</a>
+                            <a href="/Login-Form2/index.html" class="dropdown-link" id="logoutButton">Logout</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <button class="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+            <!-- Profile Completion Modal -->
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Bringing Hope and Help to Every Doorstep</h1>
+            <a href="#services" class="cta-button">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about-us">
+        <h2>About Us</h2>
+        <p>JanSahayata is a community-driven initiative dedicated to providing assistance across multiple essential <br> We aim to empower people through access to housing, healthcare, education, employment, legal support,<br> and more. Our mission is to bring resources and support to every doorstep.</p>
+        <div class="team-info">
+            <h3>Our Team </h3>
+            
+            <div class="team-members">
+                <div class="member">
+                    <div class="profile-Member">
+                        <img src="/Website/HomePage/Team Profile/bhushanp copy.jpg" alt="Profile Picture 1">
+                        <h4><a href="portfolio1.html">Bhushan Walunj</a></h4>
+                        <p>Project Manager</p>
+                    </div>
+                </div>
+                <div class="member">
+                    <div class="profile-Member">
+                        <img src="/Website/HomePage/Team Profile/profile.jpg" alt="Profile Picture 2">
+                        <h4><a href="portfolio2.html">Aditya Anerao</a></h4>
+                        <p>Community Outreach Coordinator</p>
+                    </div>
+                </div>
+                <div class="member">
+                    <div class="profile-Member">
+                        <img src="/Website/HomePage/Team Profile/bhumika.jpg" alt="Profile Picture 3">
+                        <h4><a href="portfolio3.html">Bhoomika Patil</a></h4>
+                        <p>Sustainability Specialist</p>
+                    </div>
+                </div>
+                <div class="member">
+                    <div class="profile-Member">
+                        <img src="/Website/HomePage/Team Profile/najiyaprofile copy.jpg" alt="Profile Picture 4">
+                        <h4><a href="portfolio4.html">Najiya Bagwan</a></h4>
+                        <p>Environmental Engineer</p>
+                    </div>
+                </div>
+            </div>
+            <!-- <p>We collaborate with local and global partners to offer comprehensive support to the communities we serve.</p> -->
+        </div>
+        
+        
+    </section>
+  
+    <div class="team-info">
+        <!-- <h3>Our Partners & Sponsers</h3>
+        <p>We collaborate with local and global partners to offer comprehensive support to the communities we serve.</p> -->
+        
+        <div id="sponsorId" class="sponsor-info">
+            <h3>Our Partners & Sponsors</h3>
+            <p>We collaborate with local and global partners to offer comprehensive support to the communities we serve.</p>
+            <div class="sponsors">
+                <div class="sponsor-container">
+                    <a href="https://www.pcmcindia.gov.in/" target="_blank">
+                        <img src="/Website/HomePage/Sponsers Logo/image.png" alt="Partner 1">
+                    </a>
+                    <h4>PCMC</h4>
+                    <!-- <p>Expertise in sustainable solutions and environmental initiatives.</p> -->
+                </div>
+                <div class="sponsor-container">
+                    <a href="https://www.pmc.gov.in/" target="_blank">
+                        <img src="/Website/HomePage/Sponsers Logo/PMC_logo-removebg-preview.png" alt="Partner 2">
+                    </a>
+                    <h4>PMC</h4>
+                    <!-- <p>Focused on community health and wellness programs.</p> -->
+                </div>
+                <div class="sponsor-container">
+                    <a href="https://portal.mcgm.gov.in/" target="_blank">
+                        <img src="/Website/HomePage/Sponsers Logo/BMC_MUMBAI_LOGO.png" alt="Partner 3">
+                    </a>
+                    <h4>BMC</h4>
+                    <!-- <p>Leads in educational technology and skill development.</p> -->
+                </div>
+                <div class="sponsor-container">
+                    <a href="https://www.siddhantcoe.in/" target="_blank">
+                        <img src="/Website/HomePage/Sponsers Logo/colloge logo.png" alt="Partner 4">
+                    </a>
+                    <h4>SCOE</h4>
+                    <!-- <p>Provides financial support and resources for underprivileged communities.</p> -->
+                </div>
+            </div>
+        </div>
+        
+        
+    
+    
+    <!-- Our Services Section -->
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+        <a href="/Website/sub/Housing/index.html" class="service-link">
+            <div class="service-card" id="housing4all">
+                <img src="/Website/HomePage/services logo/House.jpg"alt="Housing4All Logo" class="service-logo">
+                <h3><i>Housing4All</i></h3>
+                <p>Access housing assistance and resources for affordable living.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Health/index.html" class="service-link">
+            <div class="service-card" id="healthcarenow">
+                <img src="/Website/HomePage/services logo/Medical.jpg"alt="HealthCareNow Logo" class="service-logo">
+                <h3><i>HealthCareNow</i></h3>
+                <p>Get the healthcare services and resources you need.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Education/index.html" class="service-link">
+            <div class="service-card" id="eduskill4life">
+                <img src="/Website/HomePage/services logo/Education.png" alt="EduSkill4Life Logo" class="service-logo">
+                <h3><i>EduSkill4Life</i></h3>
+                <p>Improve your skills with educational resources and programs.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Employment/index.html" class="service-link">
+            <div class="service-card" id="jobconnect">
+                <img src="/Website/HomePage/services logo/Job.png" alt="JobConnect Logo" class="service-logo">
+                <h3><i>JobConnect</i></h3>
+                <p>Find employment and job placement opportunities.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/LegalAdvice/index.html" class="service-link">
+            <div class="service-card" id="legalhelp4u">
+                <img src="/Website/HomePage/services logo/leaglehelp.png" alt="LegalHelp4U Logo" class="service-logo">
+                <h3><i>LegalHelp4U</i></h3>
+                <p>Access legal assistance and advice when needed.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Environmental/index.html" class="service-link">
+            <div class="service-card" id="greenliving">
+                <img src="/Website/HomePage/services logo/green.png" alt="GreenLiving Logo" class="service-logo">
+                <h3><i>GreenLiving</i></h3>
+                <p>Learn about sustainable living practices for a better future.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Safety/index.html" class="service-link">
+            <div class="service-card" id="safestreets">
+                <img src="/Website/HomePage/services logo/image.png" alt="SafeStreets Logo" class="service-logo">
+                <h3><i>SafeZone</i></h3>
+                <p>Contribute to street improvement programs and safety initiatives.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Disaster/index.html" class="service-link">
+            <div class="service-card" id="ready4disaster">
+                <img src="/Website/HomePage/services logo/Disaster.png" alt="Ready4Disaster Logo" class="service-logo">
+                <h3><i>Ready4Disaster</i></h3>
+                <p>Prepare for emergencies with disaster management resources.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Tech/index.html" class="service-link">
+            <div class="service-card" id="innovate4good">
+                <img src="/Website/HomePage/services logo/TEchInovation.jpg" alt="Innovate4Good Logo" class="service-logo">
+                <h3><i>Innovate4Good</i></h3>
+                <p>Support innovation for community development and betterment.</p>
+            </div>
+        </a>
+        <a href="/Website/sub/Transportation/index.html" class="service-link">
+            <div class="service-card" id="moveeasy">
+                <img src="/Website/HomePage/services logo/move.png" alt="MoveEasy Logo" class="service-logo">
+                <h3><i>MoveEasy</i></h3>
+                <p>Transportation assistance to help you get where you need to go.</p>
+            </div>
+        </a>
+    </div>
+</section>   
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>Email:  jansahayata@gmail.com</p>
+            <p>Phone: +123 456 7890</p>
+            <p>Address: Siddhant COE Sudumbre ,Pune ,Maharashtra </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 JanSahayata. All Rights Reserved.</p>
+        <div class="social-media">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+</body>
+</html>

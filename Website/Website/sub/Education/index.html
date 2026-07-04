@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JanSahayata Education and Skill Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="/Education/jansahayata logo.png" alt="JanSahayata Logo">
+                <h1>JanSahayata Education and Skill Development</h1>
+            </div>
+            <div class="language-selector">
+                <select id="language-select">
+                    <option value="en">English</option>
+                    <option value="mr">Marathi</option>
+                    <option value="hi">Hindi</option>
+                    <option value="kn">Kannada</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#" class="active" data-section="home">Home</a></li>
+                <li><a href="#" data-section="about">About</a></li>
+                <li><a href="#" data-section="schemes">Schemes</a></li>
+                <li><a href="#" data-section="contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="active">
+            <div class="hero">
+                <div class="container">
+                    <h2 class="lang-en">Empowering Maharashtra Through Education & Skills!</h2>
+                    <h2 class="lang-mr" style="display:none">शिक्षण आणि कौशल्यांद्वारे महाराष्ट्राला सक्षम करणे!</h2>
+                    <h2 class="lang-hi" style="display:none">शिक्षा और कौशल से महाराष्ट्र को सशक्त बनाना!</h2>
+                    <h2 class="lang-kn" style="display:none">ಶಿಕ್ಷಣ ಮತ್ತು ಕೌಶಲ್ಯಗಳ ಮೂಲಕ ಮಹಾರಾಷ್ಟ್ರವನ್ನು ಶಕ್ತಿಶಾಲಿ ಮಾಡುವುದು!</h2>
+                    <p class="lang-en">Join our skill development programs and secure your future</p>
+                    <p class="lang-mr" style="display:none">आमच्या कौशल्य विकास कार्यक्रमात सामील व्हा आणि आपले भविष्य सुरक्षित करा</p>
+                    <p class="lang-hi" style="display:none">हमारे कौशल विकास कार्यक्रम में शामिल हों और अपने भविष्य को सुरक्षित करें</p>
+                    <p class="lang-kn" style="display:none">ನಮ್ಮ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಸೇರಿಕೊಳ್ಳಿ ಮತ್ತು ನಿಮ್ಮ ಭವಿಷ್ಯವನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಿ</p>
+                    <a href="#" class="btn apply-btn" data-section="apply">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="container">
+                    <div class="feature-box">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3 class="lang-en">Education Support</h3>
+                        <h3 class="lang-mr" style="display:none">शैक्षणिक मदत</h3>
+                        <h3 class="lang-hi" style="display:none">शैक्षिक सहायता</h3>
+                        <h3 class="lang-kn" style="display:none">ಶಿಕ್ಷಣ ಬೆಂಬಲ</h3>
+                        <p class="lang-en">Scholarships and free coaching for underprivileged students</p>
+                        <p class="lang-mr" style="display:none">दुर्बल विद्यार्थ्यांसाठी शिष्यवृत्ती आणि विनामूल्य कोचिंग</p>
+                        <p class="lang-hi" style="display:none">गरीब छात्रों के लिए छात्रवृत्ति और निःशुल्क कोचिंग</p>
+                        <p class="lang-kn" style="display:none">ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಉಚಿತ ತರಬೇತಿ</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-briefcase"></i>
+                        <h3 class="lang-en">Skill Development</h3>
+                        <h3 class="lang-mr" style="display:none">कौशल्य विकास</h3>
+                        <h3 class="lang-hi" style="display:none">कौशल विकास</h3>
+                        <h3 class="lang-kn" style="display:none">ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ</h3>
+                        <p class="lang-en">Vocational training programs for employment</p>
+                        <p class="lang-mr" style="display:none">रोजगारासाठी व्यावसायिक प्रशिक्षण कार्यक्रम</p>
+                        <p class="lang-hi" style="display:none">रोजगार के लिए व्यावसायिक प्रशिक्षण कार्यक्रम</p>
+                        <p class="lang-kn" style="display:none">ಉದ್ಯೋಗಕ್ಕಾಗಿ ವೃತ್ತಿಪರ ತರಬೇತಿ ಕಾರ್ಯಕ್ರಮಗಳು</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3 class="lang-en">Digital Literacy</h3>
+                        <h3 class="lang-mr" style="display:none">डिजिटल साक्षरता</h3>
+                        <h3 class="lang-hi" style="display:none">डिजिटल साक्षरता</h3>
+                        <h3 class="lang-kn" style="display:none">ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ</h3>
+                        <p class="lang-en">Free computer and internet training programs</p>
+                        <p class="lang-mr" style="display:none">विनामूल्य संगणक आणि इंटरनेट प्रशिक्षण कार्यक्रम</p>
+                        <p class="lang-hi" style="display:none">निःशुल्क कंप्यूटर और इंटरनेट प्रशिक्षण कार्यक्रम</p>
+                        <p class="lang-kn" style="display:none">ಉಚಿತ ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ತರಬೇತಿ ಕಾರ್ಯಕ್ರಮಗಳು</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="lang-en">About JanSahayata</h2>
+                <h2 class="lang-mr" style="display:none">जनसहायता बद्दल</h2>
+                <h2 class="lang-hi" style="display:none">जनसहायता के बारे में</h2>
+                <h2 class="lang-kn" style="display:none">ಜನಸಹಾಯತಾ ಬಗ್ಗೆ</h2>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lang-en">JanSahayata Education and Skill Development is an initiative aimed at providing quality education and vocational training to underprivileged youth and adults across Maharashtra. The program focuses on:</p>
+                        <p class="lang-mr" style="display:none">जनसहायता शिक्षण आणि कौशल्य विकास ही महाराष्ट्रातील दुर्बल तरुण आणि प्रौढांना गुणवत्तापूर्ण शिक्षण आणि व्यावसायिक प्रशिक्षण प्रदान करण्याचा उद्देश असलेली एक पुढाकार आहे. कार्यक्रमाचे ध्येय:</p>
+                        <p class="lang-hi" style="display:none">जनसहायता शिक्षा और कौशल विकास महाराष्ट्र भर में गरीब युवाओं और वयस्कों को गुणवत्तापूर्ण शिक्षा और व्यावसायिक प्रशिक्षण प्रदान करने के उद्देश्य से एक पहल है। कार्यक्रम इस पर केंद्रित है:</p>
+                        <p class="lang-kn" style="display:none">ಜನಸಹಾಯತಾ ಶಿಕ್ಷಣ ಮತ್ತು ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿಯು ಮಹಾರಾಷ್ಟ್ರದಾದ್ಯಂತ ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ಯುವಕರು ಮತ್ತು ವಯಸ್ಕರಿಗು ಗುಣಮಟ್ಟದ ಶಿಕ್ಷಣ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿಯನ್ನು ಒದಗಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿದೆ. ಈ ಕಾರ್ಯಕ್ರಮವು ಈ ಕೆಳಗಿನವುಗಳ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿದೆ:</p>
+                        
+                        <ul>
+                            <li class="lang-en">Free or subsidized skill development courses</li>
+                            <li class="lang-mr" style="display:none">विनामूल्य किंवा अनुदानित कौशल्य विकास अभ्यासक्रम</li>
+                            <li class="lang-hi" style="display:none">निःशुल्क या सब्सिडी वाले कौशल विकास पाठ्यक्रम</li>
+                            <li class="lang-kn" style="display:none">ಉಚಿತ ಅಥವಾ ಸಬ್ಸಿಡಿ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಕೋರ್ಸ್ಗಳು</li>
+                            
+                            <li class="lang-en">Employment-linked training programs</li>
+                            <li class="lang-mr" style="display:none">रोजगार-संबंधित प्रशिक्षण कार्यक्रम</li>
+                            <li class="lang-hi" style="display:none">रोजगार-लिंक्ड प्रशिक्षण कार्यक्रम</li>
+                            <li class="lang-kn" style="display:none">ಉದ್ಯೋಗ-ಸಂಬಂಧಿತ ತರಬೇತಿ ಕಾರ್ಯಕ್ರಮಗಳು</li>
+                            
+                            <li class="lang-en">Digital literacy and vocational training</li>
+                            <li class="lang-mr" style="display:none">डिजिटल साक्षरता आणि व्यावसायिक प्रशिक्षण</li>
+                            <li class="lang-hi" style="display:none">डिजिटल साक्षरता और व्यावसायिक प्रशिक्षण</li>
+                            <li class="lang-kn" style="display:none">ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ</li>
+                            
+                            <li class="lang-en">Scholarships for economically weaker students</li>
+                            <li class="lang-mr" style="display:none">आर्थिकदृष्ट्या दुर्बल विद्यार्थ्यांसाठी शिष्यवृत्ती</li>
+                            <li class="lang-hi" style="display:none">आर्थिक रूप से कमजोर छात्रों के लिए छात्रवृत्ति</li>
+                            <li class="lang-kn" style="display:none">ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ</li>
+                            
+                            <li class="lang-en">Entrepreneurship development support</li>
+                            <li class="lang-mr" style="display:none">उद्योजकता विकास समर्थन</li>
+                            <li class="lang-hi" style="display:none">उद्यमिता विकास सहायता</li>
+                            <li class="lang-kn" style="display:none">ಉದ್ಯಮಶೀಲತೆ ಅಭಿವೃದ್ಧಿ ಬೆಂಬಲ</li>
+                        </ul>
+                        
+                        <p class="lang-en">The goal is to empower individuals with employable skills, ensuring financial independence and contributing to Maharashtra's economic growth.</p>
+                        <p class="lang-mr" style="display:none">हेतू म्हणजे व्यक्तींना रोजगारक्षम कौशल्यांसह सक्षम करणे, आर्थिक स्वातंत्र्य सुनिश्चित करणे आणि महाराष्ट्राच्या आर्थिक वाढीत योगदान देणे.</p>
+                        <p class="lang-hi" style="display:none">लक्ष्य रोजगार योग्य कौशल के साथ व्यक्तियों को सशक्त बनाना, वित्तीय स्वतंत्रता सुनिश्चित करना और महाराष्ट्र की आर्थिक वृद्धि में योगदान देना है।</p>
+                        <p class="lang-kn" style="display:none">ಗುರಿಯು ಉದ್ಯೋಗಯೋಗ್ಯ ಕೌಶಲ್ಯಗಳೊಂದಿಗೆ ವ್ಯಕ್ತಿಗಳನ್ನು ಸಶಕ್ತಗೊಳಿಸುವುದು, ಹಣಕಾಸು ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಖಚಿತಪಡಿಸುವುದು ಮತ್ತು ಮಹಾರಾಷ್ಟ್ರದ ಆರ್ಥಿಕ ಬೆಳವಣಿಗೆಗೆ ಕೊಡುಗೆ ನೀಡುವುದು.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="about-image.jpg" alt="About JanSahayata">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schemes">
+            <div class="container">
+                <h2 class="lang-en">Maharashtra Government's Current Education & Skill Development Schemes (2025)</h2>
+                <h2 class="lang-mr" style="display:none">महाराष्ट्र शासनाचे वर्तमान शिक्षण आणि कौशल्य विकास योजना (२०२५)</h2>
+                <h2 class="lang-hi" style="display:none">महाराष्ट्र सरकार की वर्तमान शिक्षा एवं कौशल विकास योजनाएँ (2025)</h2>
+                <h2 class="lang-kn" style="display:none">ಮಹಾರಾಷ್ಟ್ರ ಸರ್ಕಾರದ ಪ್ರಸ್ತುತ ಶಿಕ್ಷಣ ಮತ್ತು ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆಗಳು (2025)</h2>
+                
+                <div class="schemes-grid">
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Mukhyamantri Yuva Karya Prashikshan Yojana (MYKPY 2.0)</h3>
+                        <h3 class="lang-mr" style="display:none">मुख्यमंत्री युवा कार्य प्रशिक्षण योजना (MYKPY 2.0)</h3>
+                        <h3 class="lang-hi" style="display:none">मुख्यमंत्री युवा कार्य प्रशिक्षण योजना (MYKPY 2.0)</h3>
+                        <h3 class="lang-kn" style="display:none">ಮುಖ್ಯಮಂತ್ರಿ ಯುವ ಕಾರ್ಯ ತರಬೇತಿ ಯೋಜನೆ (MYKPY 2.0)</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Skill training with monthly stipends for unemployed youth.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> बेरोजगार तरुणांसाठी मासिक शिष्यवृत्तीसह कौशल्य प्रशिक्षण.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> बेरोजगार युवाओं के लिए मासिक छात्रवृत्ति के साथ कौशल प्रशिक्षण।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ನಿರುದ್ಯೋಗಿ ಯುವಕರಿಗೆ ಮಾಸಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನದೊಂದಿಗೆ ಕೌಶಲ್ಯ ತರಬೇತಿ.</p>
+                        <p class="lang-en"><strong>Eligibility:</strong> 18-35 years, Maharashtra domicile.</p>
+                        <p class="lang-mr" style="display:none"><strong>पात्रता:</strong> 18-35 वर्षे, महाराष्ट्रातील रहिवासी.</p>
+                        <p class="lang-hi" style="display:none"><strong>पात्रता:</strong> 18-35 वर्ष, महाराष्ट्र निवासी.</p>
+                        <p class="lang-kn" style="display:none"><strong>ಅರ್ಹತೆ:</strong> 18-35 ವರ್ಷ, ಮಹಾರಾಷ್ಟ್ರದ ನಿವಾಸಿ.</p>
+                        <p class="lang-en"><strong>Benefits:</strong> ₹10,000/month during training.</p>
+                        <p class="lang-mr" style="display:none"><strong>लाभ:</strong> प्रशिक्षणादरम्यान ₹10,000/महिना.</p>
+                        <p class="lang-hi" style="display:none"><strong>लाभ:</strong> प्रशिक्षण के दौरान ₹10,000/माह.</p>
+                        <p class="lang-kn" style="display:none"><strong>ಲಾಭಗಳು:</strong> ತರಬೇತಿಯ ಸಮಯದಲ್ಲಿ ₹10,000/ತಿಂಗಳಿಗೆ.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Digital Maharashtra Mission 2025</h3>
+                        <h3 class="lang-mr" style="display:none">डिजिटल महाराष्ट्र मिशन २०२५</h3>
+                        <h3 class="lang-hi" style="display:none">डिजिटल महाराष्ट्र मिशन 2025</h3>
+                        <h3 class="lang-kn" style="display:none">ಡಿಜಿಟಲ್ ಮಹಾರಾಷ್ಟ್ರ ಮಿಷನ್ 2025</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Free digital literacy & IT skill courses.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> विनामूल्य डिजिटल साक्षरता आणि आयटी कौशल्य अभ्यासक्रम.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> निःशुल्क डिजिटल साक्षरता और आईटी कौशल पाठ्यक्रम।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ಉಚಿತ ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ ಮತ್ತು ಐಟಿ ಕೌಶಲ್ಯ ಕೋರ್ಸ್ಗಳು.</p>
+                        <p class="lang-en"><strong>Eligibility:</strong> 15+ years, no formal education required.</p>
+                        <p class="lang-mr" style="display:none"><strong>पात्रता:</strong> 15+ वर्षे, औपचारिक शिक्षण आवश्यक नाही.</p>
+                        <p class="lang-hi" style="display:none"><strong>पात्रता:</strong> 15+ वर्ष, कोई औपचारिक शिक्षा आवश्यक नहीं।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಅರ್ಹತೆ:</strong> 15+ ವರ್ಷ, ಯಾವುದೇ ಔಪಚಾರಿಕ ಶಿಕ್ಷಣ ಅಗತ್ಯವಿಲ್ಲ.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Rajarshi Shahu Maharaj Skill Academy (RSMSA)</h3>
+                        <h3 class="lang-mr" style="display:none">राजर्षी शाहू महाराज कौशल्य अकादमी (RSMSA)</h3>
+                        <h3 class="lang-hi" style="display:none">राजर्षि शाहू महाराज कौशल अकादमी (RSMSA)</h3>
+                        <h3 class="lang-kn" style="display:none">ರಾಜರ್ಷಿ ಶಾಹು ಮಹಾರಾಜ್ ಕೌಶಲ್ಯ ಅಕಾಡೆಮಿ (RSMSA)</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Industry-aligned vocational training.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> उद्योग-संरेखित व्यावसायिक प्रशिक्षण.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> उद्योग-संरेखित व्यावसायिक प्रशिक्षण।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ಉದ್ಯೋಗ-ಸಂಬಂಧಿತ ವೃತ್ತಿಪರ ತರಬೇತಿ.</p>
+                        <p class="lang-en"><strong>Courses:</strong> Electrician, Welding, CNC Machine Operator, etc.</p>
+                        <p class="lang-mr" style="display:none"><strong>अभ्यासक्रम:</strong> इलेक्ट्रिशियन, वेल्डिंग, सीएनसी मशीन ऑपरेटर, इ.</p>
+                        <p class="lang-hi" style="display:none"><strong>पाठ्यक्रम:</strong> इलेक्ट्रीशियन, वेल्डिंग, सीएनसी मशीन ऑपरेटर, आदि।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಕೋರ್ಸ್ಗಳು:</strong> ಎಲೆಕ್ಟ್ರಿಷಿಯನ್, ವೆಲ್ಡಿಂಗ್, ಸಿಎನ್ಸಿ ಮೆಷಿನ್ ಆಪರೇಟರ್, ಇತ್ಯಾದಿ.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Kisan Mitra Skill Yojana</h3>
+                        <h3 class="lang-mr" style="display:none">किसान मित्र कौशल्य योजना</h3>
+                        <h3 class="lang-hi" style="display:none">किसान मित्र कौशल योजना</h3>
+                        <h3 class="lang-kn" style="display:none">ಕಿಸಾನ್ ಮಿತ್ರ ಕೌಶಲ್ಯ ಯೋಜನೆ</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Agri-tech training for farmers & rural youth.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> शेतकरी आणि ग्रामीण तरुणांसाठी कृषी-तंत्रज्ञान प्रशिक्षण.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> किसानों और ग्रामीण युवाओं के लिए कृषि-तकनीक प्रशिक्षण।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ರೈತರು ಮತ್ತು ಗ್ರಾಮೀಣ ಯುವಕರಿಗಾಗಿ ಕೃಷಿ-ತಂತ್ರಜ್ಞಾನ ತರಬೇತಿ.</p>
+                        <p class="lang-en"><strong>Benefits:</strong> Subsidized equipment & market linkage support.</p>
+                        <p class="lang-mr" style="display:none"><strong>लाभ:</strong> अनुदानित उपकरणे आणि बाजार संबंध समर्थन.</p>
+                        <p class="lang-hi" style="display:none"><strong>लाभ:</strong> सब्सिडी वाले उपकरण और बाजार संपर्क सहायता।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಲಾಭಗಳು:</strong> ಸಬ್ಸಿಡಿ ಉಪಕರಣಗಳು ಮತ್ತು ಮಾರುಕಟ್ಟೆ ಸಂಪರ್ಕ ಬೆಂಬಲ.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Mahila Kaushalya Vikas Abhiyan</h3>
+                        <h3 class="lang-mr" style="display:none">महिला कौशल्य विकास अभियान</h3>
+                        <h3 class="lang-hi" style="display:none">महिला कौशल विकास अभियान</h3>
+                        <h3 class="lang-kn" style="display:none">ಮಹಿಳಾ ಕೌಶಲ್ಯ ವಿಕಾಸ್ ಅಭಿಯಾನ್</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Women-centric skill programs (Beauty, Tailoring, Food Processing).</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> महिला-केंद्रित कौशल्य कार्यक्रम (सौंदर्य, शिवणकाम, अन्न प्रक्रिया).</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> महिला-केंद्रित कौशल कार्यक्रम (सौंदर्य, सिलाई, खाद्य प्रसंस्करण)।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ಮಹಿಳಾ-ಕೇಂದ್ರಿತ ಕೌಶಲ್ಯ ಕಾರ್ಯಕ್ರಮಗಳು (ಸೌಂದರ್ಯ, ಹೊಲಿಗೆ, ಆಹಾರ ಸಂಸ್ಕರಣೆ).</p>
+                        <p class="lang-en"><strong>Eligibility:</strong> Women aged 18-45.</p>
+                        <p class="lang-mr" style="display:none"><strong>पात्रता:</strong> 18-45 वर्षे वयोगटातील महिला.</p>
+                        <p class="lang-hi" style="display:none"><strong>पात्रता:</strong> 18-45 वर्ष की महिलाएं।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಅರ್ಹತೆ:</strong> 18-45 ವರ್ಷ ವಯಸ್ಸಿನ ಮಹಿಳೆಯರು.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Mumbai Metropolitan Region Skill Development Project (MMRSDP)</h3>
+                        <h3 class="lang-mr" style="display:none">मुंबई महानगर प्रदेश कौशल्य विकास प्रकल्प (MMRSDP)</h3>
+                        <h3 class="lang-hi" style="display:none">मुंबई मेट्रोपॉलिटन रीजन स्किल डेवलपमेंट प्रोजेक्ट (MMRSDP)</h3>
+                        <h3 class="lang-kn" style="display:none">ಮುಂಬೈ ಮಹಾನಗರ ಪ್ರದೇಶ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆ (MMRSDP)</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Job-ready training for urban youth.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> शहरी तरुणांसाठी नोकरी-तयार प्रशिक्षण.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> शहरी युवाओं के लिए नौकरी-तैयार प्रशिक्षण।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ನಗರ ಯುವಕರಿಗಾಗಿ ಉದ್ಯೋಗ-ಸಿದ್ಧ ತರಬೇತಿ.</p>
+                        <p class="lang-en"><strong>Partners:</strong> TATA, Infosys, Mahindra.</p>
+                        <p class="lang-mr" style="display:none"><strong>भागीदार:</strong> टाटा, इन्फोसिस, महिंद्रा.</p>
+                        <p class="lang-hi" style="display:none"><strong>साझेदार:</strong> टाटा, इंफोसिस, महिंद्रा।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಪಾಲುದಾರರು:</strong> ಟಾಟಾ, ಇನ್ಫೋಸಿಸ್, ಮಹೀಂದ್ರ.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Vidarbha & Marathwada Skill Revival Plan</h3>
+                        <h3 class="lang-mr" style="display:none">विदर्भ आणि मराठवाडा कौशल्य पुनरुज्जीवन योजना</h3>
+                        <h3 class="lang-hi" style="display:none">विदर्भ और मराठवाड़ा स्किल रिवाइवल प्लान</h3>
+                        <h3 class="lang-kn" style="display:none">ವಿದರ್ಭ ಮತ್ತು ಮರಾಠವಾಡಾ ಕೌಶಲ್ಯ ಪುನರುಜ್ಜೀವನ ಯೋಜನೆ</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Reducing regional disparity via localized training centers.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> स्थानिक प्रशिक्षण केंद्रांद्वारे प्रादेशिक असमानता कमी करणे.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> स्थानीय प्रशिक्षण केंद्रों के माध्यम से क्षेत्रीय असमानता को कम करना।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ಸ್ಥಳೀಕೃತ ತರಬೇತಿ ಕೇಂದ್ರಗಳ ಮೂಲಕ ಪ್ರಾದೇಶಿಕ ಅಸಮಾನತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು.</p>
+                    </div>
+                    
+                    <div class="scheme-card">
+                        <h3 class="lang-en">Apprenticeship Utsav 2025</h3>
+                        <h3 class="lang-mr" style="display:none">अप्रेंटिसशिप उत्सव २०२५</h3>
+                        <h3 class="lang-hi" style="display:none">अप्रेंटिसशिप उत्सव 2025</h3>
+                        <h3 class="lang-kn" style="display:none">ಅಪ್ರೆಂಟಿಸ್ಶಿಪ್ ಉತ್ಸವ 2025</h3>
+                        <p class="lang-en"><strong>Objective:</strong> Mandatory 6-month apprenticeships in MSMEs.</p>
+                        <p class="lang-mr" style="display:none"><strong>उद्देश:</strong> MSME मध्ये अनिवार्य 6-महिन्यांचे अप्रेंटिसशिप.</p>
+                        <p class="lang-hi" style="display:none"><strong>उद्देश:</strong> एमएसएमई में अनिवार्य 6-माह की अप्रेंटिसशिप।</p>
+                        <p class="lang-kn" style="display:none"><strong>ಉದ್ದೇಶ:</strong> ಎಂಎಸ್ಎಂಇಗಳಲ್ಲಿ ಕಡ್ಡಾಯ 6-ತಿಂಗಳ ಅಪ್ರೆಂಟಿಸ್ಶಿಪ್.</p>
+                        <p class="lang-en"><strong>Stipend:</strong> ₹8,000-12,000/month.</p>
+                        <p class="lang-mr" style="display:none"><strong>शिष्यवृत्ती:</strong> ₹8,000-12,000/महिना.</p>
+                        <p class="lang-hi" style="display:none"><strong>छात्रवृत्ति:</strong> ₹8,000-12,000/माह.</p>
+                        <p class="lang-kn" style="display:none"><strong>ವಿದ್ಯಾರ್ಥಿವೇತನ:</strong> ₹8,000-12,000/ತಿಂಗಳಿಗೆ.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="lang-en">Quick Links</h3>
+                    <h3 class="lang-mr" style="display:none">द्रुत दुवे</h3>
+                    <h3 class="lang-hi" style="display:none">त्वरित लिंक</h3>
+                    <h3 class="lang-kn" style="display:none">ತ್ವರಿತ ಲಿಂಕ್ಗಳು</h3>
+                    <ul>
+                        <li><a href="#" data-section="home" class="lang-en">Home</a><a href="#" data-section="home" class="lang-mr" style="display:none">मुख्यपृष्ठ</a><a href="#" data-section="home" class="lang-hi" style="display:none">होम</a><a href="#" data-section="home" class="lang-kn" style="display:none">ಮುಖಪುಟ</a></li>
+                        <li><a href="#" data-section="about" class="lang-en">About</a><a href="#" data-section="about" class="lang-mr" style="display:none">विषयी</a><a href="#" data-section="about" class="lang-hi" style="display:none">के बारे में</a><a href="#" data-section="about" class="lang-kn" style="display:none">ಬಗ್ಗೆ</a></li>
+                        <li><a href="#" data-section="schemes" class="lang-en">Schemes</a><a href="#" data-section="schemes" class="lang-mr" style="display:none">योजना</a><a href="#" data-section="schemes" class="lang-hi" style="display:none">योजनाएँ</a><a href="#" data-section="schemes" class="lang-kn" style="display:none">ಯೋಜನೆಗಳು</a></li>
+                        <li><a href="#" data-section="apply" class="lang-en">Apply</a><a href="#" data-section="apply" class="lang-mr" style="display:none">अर्ज करा</a><a href="#" data-section="apply" class="lang-hi" style="display:none">आवेदन करें</a><a href="#" data-section="apply" class="lang-kn" style="display:none">ಅರ್ಜಿ ಸಲ್ಲಿಸಿ</a></li>
+                        <li><a href="#" data-section="contact" class="lang-en">Contact</a><a href="#" data-section="contact" class="lang-mr" style="display:none">संपर्क</a><a href="#" data-section="contact" class="lang-hi" style="display:none">संपर्क करें</a><a href="#" data-section="contact" class="lang-kn" style="display:none">ಸಂಪರ್ಕ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="lang-en">Important Schemes</h3>
+                    <h3 class="lang-mr" style="display:none">महत्त्वाच्या योजना</h3>
+                    <h3 class="lang-hi" style="display:none">महत्वपूर्ण योजनाएँ</h3>
+                    <h3 class="lang-kn" style="display:none">ಪ್ರಮುಖ ಯೋಜನೆಗಳು</h3>
+                    <ul>
+                        <li><a href="#" class="lang-en">Mukhyamantri Yuva Karya Prashikshan Yojana</a><a href="#" class="lang-mr" style="display:none">मुख्यमंत्री युवा कार्य प्रशिक्षण योजना</a><a href="#" class="lang-hi" style="display:none">मुख्यमंत्री युवा कार्य प्रशिक्षण योजना</a><a href="#" class="lang-kn" style="display:none">ಮುಖ್ಯಮಂತ್ರಿ ಯುವ ಕಾರ್ಯ ತರಬೇತಿ ಯೋಜನೆ</a></li>
+                        <li><a href="#" class="lang-en">Digital Maharashtra Mission</a><a href="#" class="lang-mr" style="display:none">डिजिटल महाराष्ट्र मिशन</a><a href="#" class="lang-hi" style="display:none">डिजिटल महाराष्ट्र मिशन</a><a href="#" class="lang-kn" style="display:none">ಡಿಜಿಟಲ್ ಮಹಾರಾಷ್ಟ್ರ ಮಿಷನ್</a></li>
+                        <li><a href="#" class="lang-en">Mahila Kaushalya Vikas Abhiyan</a><a href="#" class="lang-mr" style="display:none">महिला कौशल्य विकास अभियान</a><a href="#" class="lang-hi" style="display:none">महिला कौशल विकास अभियान</a><a href="#" class="lang-kn" style="display:none">ಮಹಿಳಾ ಕೌಶಲ್ಯ ವಿಕಾಸ್ ಅಭಿಯಾನ್</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="lang-en">Connect With Us</h3>
+                    <h3 class="lang-mr" style="display:none">आमच्याशी जोडा</h3>
+                    <h3 class="lang-hi" style="display:none">हमसे जुड़ें</h3>
+                    <h3 class="lang-kn" style="display:none">ನಮ್ಮೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="newsletter">
+                        <h4 class="lang-en">Subscribe to Newsletter</h4>
+                        <h4 class="lang-mr" style="display:none">वृत्तपत्रिकेची सदस्यता घ्या</h4>
+                        <h4 class="lang-hi" style="display:none">न्यूज़लेटर की सदस्यता लें</h4>
+                        <h4 class="lang-kn" style="display:none">ವಾರ್ತಾಪತ್ರಿಕೆಗೆ ಚಂದಾದಾರರಾಗಿ</h4>
+                        <form id="newsletter-form">
+                            <input type="email" placeholder="Your Email" class="lang-en" required>
+                            <input type="email" placeholder="तुमचा ईमेल" class="lang-mr" style="display:none" required>
+                            <input type="email" placeholder="आपका ईमेल" class="lang-hi" style="display:none" required>
+                            <input type="email" placeholder="ನಿಮ್ಮ ಇಮೇಲ್" class="lang-kn" style="display:none" required>
+                            <button type="submit" class="lang-en">Subscribe</button>
+                            <button type="submit" class="lang-mr" style="display:none">सदस्यता घ्या</button>
+                            <button type="submit" class="lang-hi" style="display:none">सदस्यता लें</button>
+                            <button type="submit" class="lang-kn" style="display:none">ಚಂದಾದಾರರಾಗಿ</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="lang-en">&copy; 2025 JanSahayata Education and Skill Development. All Rights Reserved.</p>
+                <p class="lang-mr" style="display:none">&copy; २०२५ जनसहायता शिक्षण आणि कौशल्य विकास. सर्व हक्क राखीव.</p>
+                <p class="lang-hi" style="display:none">&copy; 2025 जनसहायता शिक्षा और कौशल विकास। सर्वाधिकार सुरक्षित।</p>
+                <p class="lang-kn" style="display:none">&copy; 2025 ಜನಸಹಾಯತಾ ಶಿಕ್ಷಣ ಮತ್ತು ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ. ಎಲ್ಲ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಿವೆ.</p>
+                
+                <div class="footer-links">
+                    <a href="#" class="lang-en">Privacy Policy</a>
+                    <a href="#" class="lang-mr" style="display:none">गोपनीयता धोरण</a>
+                    <a href="#" class="lang-hi" style="display:none">गोपनीयता नीति</a>
+                    <a href="#" class="lang-kn" style="display:none">ಗೌಪ್ಯತಾ ನೀತಿ</a>
+                    
+                    <a href="#" class="lang-en">Terms of Service</a>
+                    <a href="#" class="lang-mr" style="display:none">सेवा अटी</a>
+                    <a href="#" class="lang-hi" style="display:none">सेवा की शर्तें</a>
+                    <a href="#" class="lang-kn" style="display:none">ಸೇವೆಯ ನಿಯಮಗಳು</a>
+                    
+                    <a href="#" class="lang-en">Accessibility</a>
+                    <a href="#" class="lang-mr" style="display:none">प्रवेशयोग्यता</a>
+                    <a href="#" class="lang-hi" style="display:none">सुगम्यता</a>
+                    <a href="#" class="lang-kn" style="display:none">ಪ್ರವೇಶಸಾಧ್ಯತೆ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

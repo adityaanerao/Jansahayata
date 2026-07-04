@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JanSahayata Environmental & Waste Management Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="/Environmental/jansahayata logo.png" alt="JanSahayata Logo">
+                <h1>JanSahayata Environmental & Waste Management Services</h1>
+            </div>
+            <div class="language-selector">
+                <select id="language-select">
+                    <option value="en">English</option>
+                    <option value="mr">Marathi</option>
+                    <option value="hi">Hindi</option>
+                    <option value="kn">Kannada</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#" data-i18n="nav.home">Home</a></li>
+                <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+                <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                <li><a href="#schemes" data-i18n="nav.schemes">Government Schemes</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h2 data-i18n="hero.title">Sustainable Waste Management for a Cleaner Maharashtra</h2>
+            <p data-i18n="hero.subtitle">Partnering with communities and industries for effective environmental solutions</p>
+            
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-i18n="about.title">About JanSahayata</h2>
+            <div class="about-content">
+                <p data-i18n="about.text1">JanSahayata is a recognized environmental service provider committed to sustainable waste management and pollution control. We work in alignment with Maharashtra Government's environmental policies to ensure eco-friendly waste disposal.</p>
+                <p data-i18n="about.text2">Our mission is to create cleaner, greener communities through innovative waste management solutions and public awareness programs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-i18n="services.title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-trash"></i>
+                    <h3 data-i18n="services.solid">Solid & Liquid Waste Management</h3>
+                    <p data-i18n="services.solid_desc">Collection, segregation, and recycling services</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3 data-i18n="services.ewaste">E-Waste & Hazardous Waste Disposal</h3>
+                    <p data-i18n="services.ewaste_desc">Safe disposal as per CPCB/MPCB guidelines</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-recycle"></i>
+                    <h3 data-i18n="services.plastic">Plastic Waste Processing</h3>
+                    <p data-i18n="services.plastic_desc">Under EPR Compliance</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-industry"></i>
+                    <h3 data-i18n="services.industrial">Industrial Effluent Treatment</h3>
+                    <p data-i18n="services.industrial_desc">Comprehensive solutions for industries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schemes" class="schemes">
+        <div class="container">
+            <h2 data-i18n="schemes.title">Maharashtra Government Schemes (2025)</h2>
+            <div class="schemes-list">
+                <div class="scheme">
+                    <h3 data-i18n="schemes.swachh">Swachh Maharashtra Abhiyan 2.0</h3>
+                    <p data-i18n="schemes.swachh_desc">Focus: 100% waste segregation, zero landfill policy. Benefits: Subsidy for waste processing units, composting incentives.</p>
+                </div>
+                <div class="scheme">
+                    <h3 data-i18n="schemes.vasundhara">Majhi Vasundhara 3.0</h3>
+                    <p data-i18n="schemes.vasundhara_desc">Focus: Climate resilience, plastic waste reduction, tree plantation. Target: 5000+ schools & colleges as "Green Campuses".</p>
+                </div>
+                <div class="scheme">
+                    <h3 data-i18n="schemes.ewaste">E-Waste Maharashtra Program</h3>
+                    <p data-i18n="schemes.ewaste_desc">Objective: Safe disposal of 1 lakh MT e-waste annually via authorized recyclers. Incentives: Tax rebates for certified e-waste handlers.</p>
+                </div>
+                <div class="scheme">
+                    <h3 data-i18n="schemes.epr">Extended Producer Responsibility (EPR) Portal</h3>
+                    <p data-i18n="schemes.epr_desc">Mandate: Brands must register & recycle plastic/e-waste.</p>
+                </div>
+                <div class="scheme">
+                    <h3 data-i18n="schemes.medical">Bio-Medical Waste Management (Amendment 2025)</h3>
+                    <p data-i18n="schemes.medical_desc">New Rules: GPS-tracked disposal, stricter penalties for violations.</p>
+                </div>
+                <div class="scheme">
+                    <h3 data-i18n="schemes.zerowaste">Zero Waste Cities Mission</h3>
+                    <p data-i18n="schemes.zerowaste_desc">Coverage: Pune, Nagpur, Thane, Nashik. Goal: 100% wet waste composting by 2026.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="review-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="review.title">Review Your Application</h2>
+            <div id="review-content"></div>
+            <div class="modal-actions">
+                <button type="button" id="edit-btn" class="btn btn-secondary" data-i18n="review.edit">Edit Application</button>
+                <button type="button" id="submit-btn" class="btn" data-i18n="review.submit">Submit Application</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="success-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 data-i18n="success.title">Application Submitted Successfully!</h2>
+            <p data-i18n="success.message">Thank you for applying to JanSahayata Environmental & Waste Management Services. We will review your application and contact you shortly.</p>
+            <button type="button" id="close-success" class="btn" data-i18n="success.close">Close</button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-i18n="contact.title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.info">Contact Information</h3>
+                    <p><i class="fas fa-phone"></i> <span data-i18n="contact.helpline">Helpline</span>: 1800-XXX-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> Email: helpdesk@jansahayataenviro.gov.in</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="contact.address">Head Office</span>: Maharashtra Pollution Control Board Complex, Mumbai</p>
+                </div>
+                <div class="contact-form">
+                    <h3 data-i18n="contact.query">Send us a Query</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" data-i18n-placeholder="contact.name_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" data-i18n-placeholder="contact.email_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" data-i18n-placeholder="contact.message_placeholder" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-i18n="contact.submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.about">About JanSahayata</h3>
+                    <p data-i18n="footer.about_text">Committed to sustainable waste management and environmental conservation in Maharashtra.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer.links">Quick Links</h3>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer.link1">About Us</a></li>
+                        <li><a href="#services" data-i18n="footer.link2">Services</a></li>
+                        <li><a href="#schemes" data-i18n="footer.link3">Government Schemes</a></li>
+                        <li><a href="#application" data-i18n="footer.link4">Apply Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer.resources">Resources</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.resource1">Waste Management Guidelines</a></li>
+                        <li><a href="#" data-i18n="footer.resource2">EPR Compliance</a></li>
+                        <li><a href="#" data-i18n="footer.resource3">Recycling Centers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2025 JanSahayata Environmental & Waste Management Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="i18n.js"></script>
+</body>
+</html>

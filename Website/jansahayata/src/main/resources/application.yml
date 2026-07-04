@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/janshayata
+    username: root
+    password: Aditya
+  jpa:
+    hibernate.ddl-auto: update
+openai:
+  api.key: your-api-key-here
+  app:
+    jwt-secret: YourSecretKeyHereAtLeast256BitsLongForHS512Algorithm
+    jwt-expiration-ms: 86400000  # 24 hours

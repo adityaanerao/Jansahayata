@@ -1,0 +1,287 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Profile - Jansahayata</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+    <body>
+        <header>
+            <div class="container header-content">
+                <div class="logo">Jan<span>Sahayata</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="#"><i class="fas fa-bell"></i> Notifications</a></li>
+                        <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                        <li><a href="/Login-Form2/index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <div class="profile-container">
+                <div class="profile-header">
+                    <button class="edit-profile-btn" id="editProfileBtn">
+                        <i class="fas fa-edit"></i> Edit Profile
+                    </button>
+                    <img src=""  class="profile-picture" id="profilePicture">
+                    <h1 class="user-name" id="userName"></h1>
+                    <p class="user-title"></p>
+                </div>
+
+                <div class="profile-body">
+                    <div class="profile-section">
+                        <h2 class="section-title"><i class="fas fa-user-circle"></i> Personal Information</h2>
+
+                        <div class="info-item">
+                            <span class="info-label">Full Name</span>
+                            <div class="info-value" id="fullName"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Date of Birth</span>
+                            <div class="info-value" id="dob"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Gender</span>
+                            <div class="info-value" id="gender"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Aadhaar Number</span>
+                            <div class="info-value">
+                                
+                                <span class="verification-badge">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h2 class="section-title"><i class="fas fa-address-card"></i> Contact Details</h2>
+
+                        <div class="info-item">
+                            <span class="info-label">Mobile Number</span>
+                            <div class="info-value" id="mobile"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Email Address</span>
+                            <div class="info-value" id="email"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Address</span>
+                            <div class="info-value" id="address">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h2 class="section-title"><i class="fas fa-hand-holding-heart"></i> Scheme Information</h2>
+
+                        <div class="info-item">
+                            <span class="info-label">Scheme Name</span>
+                            <div class="info-value" id="schemeName"></div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Application Status</span>
+                            <div class="info-value">
+                                <span style="color: var(--success-color); font-weight: 600;">
+                                    <i class="fas fa-check-circle"></i> 
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Benefit Amount</span>
+                            <div class="info-value" id="benefitAmount">₹2,50,000</div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Last Updated</span>
+                            <div class="info-value" id="lastUpdated">15 March 2023</div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+        <!-- Add this section before the footer -->
+    <section class="scheme-selection">
+        <div class="container">
+            <h2><i class="fas fa-list-check"></i> Available Schemes</h2>
+            <p>Select one or more schemes you're interested in:</p>
+
+            <div class="scheme-list">
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme1" name="scheme" value="Housing4All">
+                    <label for="scheme1">Housing4All - Affordable housing assistance</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme2" name="scheme" value="HealthCareNow">
+                    <label for="scheme2">HealthCareNow - Healthcare services</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme3" name="scheme" value="EduSkill4Life">
+                    <label for="scheme3">EduSkill4Life - Educational programs</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme4" name="scheme" value="JobConnect">
+                    <label for="scheme4">JobConnect - Job opportunities</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme5" name="scheme" value="LegalHelp4U">
+                    <label for="scheme5">LegalHelp4U - Legal assistance</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme6" name="scheme" value="GreenLiving">
+                    <label for="scheme6">GreenLiving - Sustainable living</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme7" name="scheme" value="SafeStreets">
+                    <label for="scheme7">SafeStreets - Street improvement</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme8" name="scheme" value="Ready4Disaster">
+                    <label for="scheme8">Ready4Disaster - Disaster preparedness</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme9" name="scheme" value="Innovate4Good">
+                    <label for="scheme9">Innovate4Good - Community innovation</label>
+                </div>
+                <div class="scheme-item">
+                    <input type="checkbox" id="scheme10" name="scheme" value="MoveEasy">
+                    <label for="scheme10">MoveEasy - Transportation assistance</label>
+                </div>
+            </div>
+
+            <button class="apply-btn" id="applySchemesBtn">
+                <i class="fas fa-paper-plane"></i> Apply for Selected Schemes
+            </button>
+        </div>
+    </section>
+        <section id="dynamic-forms-section" class="form-section">
+            <div class="container">
+                <h2><i class="fas fa-file-alt"></i> Scheme Application Form</h2>
+                <form id="dynamic-form-container"></form>
+            </div>
+        </section>
+
+        <div id="editProfileModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Edit Profile</h2>
+                <form id="profileEditForm">
+                    <!-- Personal Information -->
+                    <div class="form-group">
+                        <label for="editName">Full Name</label>
+                        <input type="text" id="editName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editDob">Date of Birth</label>
+                        <input type="date" id="editDob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <select id="editGender">
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editAadhaar">Aadhaar Number</label>
+                        <input type="text" id="editAadhaar" maxlength="12" pattern="\d{12}" required>
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="form-group">
+                        <label for="editMobile">Mobile Number</label>
+                        <input type="tel" id="editMobile" pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editEmail">Email Address</label>
+                        <input type="email" id="editEmail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editAddress">Address</label>
+                        <textarea id="editAddress" rows="3"></textarea>
+                    </div>
+
+                    <!-- Scheme Information -->
+<!--                    <div class="form-group">-->
+<!--                        <label for="editScheme">Scheme Name</label>-->
+<!--                        <input type="text" id="editScheme">-->
+<!--                    </div>-->
+
+                    <div class="form-group">
+                        <label for="editStatus">Application Status</label>
+                        <select id="editStatus">
+                            <option value="Pending">Pending</option>
+                            <option value="Approved">Approved</option>
+                            <option value="Rejected">Rejected</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editBenefitAmount">Benefit Amount</label>
+                        <input type="number" id="editBenefitAmount" min="0" step="1000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editLastUpdated">Last Updated</label>
+                        <input type="date" id="editLastUpdated">
+                    </div>
+
+                    <!-- Profile Picture -->
+                    <div class="form-group">
+                        <label for="editProfilePic">Profile Picture</label>
+                        <input type="file" id="editProfilePic" accept="image/*">
+                    </div>
+
+                    <!-- Documents Upload -->
+                    <div class="form-group">
+                        <label for="aadhaarUpload">Upload Aadhaar Card</label>
+                        <input type="file" id="aadhaarUpload" accept=".pdf,.jpg,.png">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="incomeCertUpload">Upload Income Certificate</label>
+                        <input type="file" id="incomeCertUpload" accept=".pdf,.jpg,.png">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="propertyDocUpload">Upload Property Documents</label>
+                        <input type="file" id="propertyDocUpload" accept=".pdf,.jpg,.png">
+                    </div>
+
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </form>
+            </div>
+        </div>
+
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2023 Jansahayata Government Portal. All rights reserved.</p>
+                <p>For any assistance, please contact our helpline: 1800-123-4567</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+    </html>

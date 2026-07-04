@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JanSahayata Health & Sanitization Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="/Health/jansahayata logo.png" alt="Maharashtra Government Logo" class="govt-logo">
+            <div class="title-container">
+                <h1>JanSahayata Health and Sanitization Services</h1>
+                <p>Government of Maharashtra | Department of Health & Family Welfare</p>
+            </div>
+        </div>
+        <div class="language-selector">
+            <select id="language-select">
+                <option value="en">English</option>
+                <option value="mr">मराठी</option>
+                <option value="hi">हिन्दी</option>
+                <option value="kn">ಕನ್ನಡ</option>
+            </select>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#" data-i18n="nav.home">Home</a></li>
+            <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2 data-i18n="hero.title">Access Government Health & Sanitization Services</h2>
+                <p data-i18n="hero.subtitle">Apply online for medical camps, sanitation services, waste disposal and more</p>
+                <a href="#application" class="cta-button" data-i18n="hero.apply">Apply Now</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2 data-i18n="about.title">About JanSahayata Services</h2>
+            <div class="about-content">
+                <p data-i18n="about.text1">The JanSahayata Health and Sanitization Services initiative by the Government of Maharashtra aims to provide accessible healthcare and sanitation facilities to all citizens across urban and rural areas.</p>
+                <p data-i18n="about.text2">Our mission is to ensure clean living environments, preventive healthcare, and proper waste management through various government programs and community participation.</p>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <h2 data-i18n="services.title">Available Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-hospital"></i>
+                    <h3 data-i18n="services.medical">Medical Check-up Camps</h3>
+                    <p data-i18n="services.medical_desc">Free health check-ups in rural and urban areas</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-broom"></i>
+                    <h3 data-i18n="services.sanitation">Sanitation Services</h3>
+                    <p data-i18n="services.sanitation_desc">Pest control and community cleaning</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-trash"></i>
+                    <h3 data-i18n="services.waste">Waste Disposal</h3>
+                    <p data-i18n="services.waste_desc">Proper collection and disposal of waste</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tint"></i>
+                    <h3 data-i18n="services.water">Water Testing</h3>
+                    <p data-i18n="services.water_desc">Clean drinking water quality testing</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-syringe"></i>
+                    <h3 data-i18n="services.vaccine">Vaccination Camps</h3>
+                    <p data-i18n="services.vaccine_desc">For children and adults</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mosquito"></i>
+                    <h3 data-i18n="services.disease">Disease Control</h3>
+                    <p data-i18n="services.disease_desc">Malaria/Dengue prevention</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 data-i18n="contact.title">Contact Information</h2>
+            <div class="contact-container">
+                <div class="contact-method">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3 data-i18n="contact.submit_at">Submit Applications At</h3>
+                    <p data-i18n="contact.gram_panchayat">Gram Panchayat Office (Rural)</p>
+                    <p data-i18n="contact.municipal">Municipal Corporation Office (Urban)</p>
+                    <p data-i18n="contact.phc">Primary Health Centre (PHC)</p>
+                </div>
+                <div class="contact-method">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3 data-i18n="contact.helpline">Helpline Numbers</h3>
+                    <p><strong data-i18n="contact.health_helpline">Maharashtra Health Helpline</strong>: 104</p>
+                    <p><strong data-i18n="contact.swachh_helpline">Swachh Bharat Helpline</strong>: 1969</p>
+                </div>
+                <div class="contact-method">
+                    <i class="fas fa-clock"></i>
+                    <h3 data-i18n="contact.hours">Working Hours</h3>
+                    <p data-i18n="contact.weekdays">Monday to Friday: 9:00 AM - 5:00 PM</p>
+                    <p data-i18n="contact.saturday">Saturday: 9:00 AM - 1:00 PM</p>
+                    <p data-i18n="contact.sunday">Sunday: Closed</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 data-i18n="footer.quick_links">Quick Links</h3>
+                <ul>
+                    <li><a href="#" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="#application" data-i18n="hero.apply">Apply Online</a></li>
+                    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 data-i18n="footer.related_sites">Related Government Sites</h3>
+                <ul>
+                    <li><a href="https://maharashtra.gov.in" target="_blank" data-i18n="footer.maha_gov">Maharashtra Government</a></li>
+                    <li><a href="https://www.swachhbharatmission.gov.in" target="_blank" data-i18n="footer.swachh_bharat">Swachh Bharat Mission</a></li>
+                    <li><a href="https://www.pmjay.gov.in" target="_blank" data-i18n="footer.pmjay">Ayushman Bharat PM-JAY</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_Maharashtra.svg" alt="Maharashtra Government Logo" class="footer-logo">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.copyright">© 2023 Government of Maharashtra, Department of Health & Family Welfare. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="i18n.js"></script>
+</body>
+</html>
